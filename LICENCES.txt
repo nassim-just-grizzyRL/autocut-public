@@ -1,4 +1,4 @@
-LOGICIELS LIBRES UTILISÉS PAR AUTOCUT
+LOGICIELS LIBRES UTILISÉS PAR AUTOCUT 1.0
 
 Fournis avec AutoCut
   Python 3.12              licence PSF            https://www.python.org

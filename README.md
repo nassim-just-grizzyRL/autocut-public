@@ -1,28 +1,89 @@
 # AutoCut
 
-Logiciel de montage gratuit pour Windows, simple même si tu débutes.
+**Le montage vidéo simple, même si tu débutes.** AutoCut coupe les blancs, écrit les sous-titres et pose les animations. Tu gardes la main sur tout.
 
-## [Télécharger AutoCut](https://github.com/nassim-just-grizzyRL/autocut-public/raw/main/AutoCut-Installer.exe)
+### [⬇ Télécharger AutoCut pour Windows](https://github.com/nassim-just-grizzyRL/autocut-public/raw/main/AutoCut-Installer.exe)
 
-Version 6.0, Windows 64 bits, 52 Mo.
+Version 1.0 · Gratuit · Windows 64 bits · 52 Mo
 
-## Ce qu'il fait
+![AutoCut avec une vidéo, des sous-titres et une animation](images/montage.png)
 
-- Coupe les blancs et les bruits parasites
-- Écrit les sous-titres automatiquement
-- Pose des animations sur ce que tu dis, avec près de 700 modèles
-- Monte ta vidéo dans un style que tu lui apprends en lui donnant des vidéos
-- Zooms, effets, transitions, textes, bruitages, points d'animation
-- Modifie ta vidéo quand tu lui écris ce que tu veux
+## Ce qu'il fait tout seul
+
+- **Couper les blancs** : enlève les silences, et les bruits parasites comme le clavier ou la toux. Tu règles la durée et la marge, et tu peux tout remettre.
+- **Enlever les répétitions** : trouve les phrases redites et les bégaiements, et garde la dernière prise. Tu vois ce qui sera coupé avant de valider.
+- **Sous-titres automatiques** : écrit ce que tu dis, mot par mot, avec 40 styles. Chaque phrase se corrige d'un clic.
+- **Motion design automatique** : pose des animations sur les moments importants. Tu peux décrire ce que tu veux : « des chiffres façon néon, rien de trop chargé ».
+- **Zooms automatiques** : resserre un plan sur deux pour donner du rythme.
+- **Photo de profil animée** : ta photo apparaît en petit et bouge avec ta voix.
+
+## Monter dans ton style
+
+Donne à AutoCut des vidéos montées comme tu aimes. Il retient le rythme, les zooms, les sous-titres, les couleurs et les types d'animations, jamais le sujet. Ensuite, onglet **Montage** : choisis le style, clique « Monter ma vidéo ».
+
+Il peut aussi regarder les animations d'une vidéo et en créer du même genre, que tu modifies ensuite.
+
+## Monter à la main
+
+- Près de **700 animations** rangées par catégories : gaming, histoire, humour, chiffres, schémas, réseaux…
+- **123 styles de texte**, des effets, des looks, des transitions et des bruitages
+- **Tes propres bruitages**, gardés pour toutes tes vidéos
+- **Tes propres motion designs**, à partir d'une description ou d'une image
+- Points d'animation pour faire bouger la taille, la position, la rotation et l'opacité
+- Vitesse, arrêt sur image, couleurs, plusieurs pistes, annuler et rétablir
+- Un son seul suffit : AutoCut peut créer les images à partir de ta voix
+
+![Les styles de texte](images/textes.png)
+
+## Demander à l'IA
+
+Écris ta demande sous la vidéo, par exemple :
+
+- « zoom punch ici avec un whoosh »
+- « écris SALUT en jaune en haut pendant 2 secondes »
+- « coupe les blancs et mets des sous-titres »
+- « passe en format TikTok »
+
+Tu choisis ton IA à l'installation, et tu peux en changer quand tu veux :
+
+| | Prix | Internet | Pour qui |
+|---|---|---|---|
+| **Sur ton PC** | Gratuit | Seulement pour la télécharger | Ceux qui veulent tout garder chez eux |
+| **Avec ta clé API** (Claude, ChatGPT, Gemini, Mistral, OpenRouter…) | Payé par ton compte API | Oui | Les petits PC, ou ceux qui ont déjà une clé |
+| **Sans IA** | Gratuit | Non | La coupe, les sous-titres et les animations marchent quand même |
+
+Pour l'IA sur ton PC, AutoCut regarde ta machine et te conseille un modèle :
+
+| Modèle | Téléchargement | Conseillé pour |
+|---|---|---|
+| Léger | 1,8 Go | Petit PC |
+| Équilibré | 2,5 Go | La plupart des PC (8 Go de mémoire) |
+| Fort | 5 Go | Carte graphique de 8 Go |
+| Très fort | 9 Go | Carte graphique de 12 Go ou plus |
+
+![Le choix de l'IA](images/mon-ia.png)
+
+## Exporter
+
+- Vidéo **MP4** jusqu'en 4K, ou le son seul
+- Formats 16:9 (YouTube), 9:16 (TikTok, Reels, Shorts), 1:1, 4:5 et 21:9
 
 ## Installer
 
-1. Télécharge puis ouvre `AutoCut-Installer.exe`.
-2. Windows peut afficher « Windows a protégé votre ordinateur », car l'installeur n'est pas signé : clique « Informations complémentaires », puis « Exécuter quand même ».
-3. Choisis ton IA : une IA gratuite sur ton PC (le modèle conseillé pour ta machine est indiqué), la tienne avec une clé API (Claude, ChatGPT, Gemini, Mistral...), ou aucune.
+1. [Télécharge l'installeur](https://github.com/nassim-just-grizzyRL/autocut-public/raw/main/AutoCut-Installer.exe) et ouvre-le.
+2. Windows peut afficher « Windows a protégé votre ordinateur », car l'installeur n'est pas signé. Clique « Informations complémentaires », puis « Exécuter quand même ».
+3. Choisis ton IA, et c'est prêt.
+
+**Il faut** Windows 10 ou 11 en 64 bits et environ 250 Mo libres. Les sous-titres téléchargent 490 Mo la première fois, puis marchent sans internet. Une carte graphique n'est pas obligatoire, mais elle rend l'IA bien plus rapide.
+
+**Pour mettre à jour**, réinstalle par-dessus : tes projets sont gardés. **Pour désinstaller**, passe par les paramètres de Windows.
 
 ## Vie privée
 
-Tes vidéos et tes projets restent sur ton PC. Avec une clé API, l'IA choisie reçoit tes demandes, le texte de ce qui est dit et les images à regarder, jamais la vidéo entière.
+Tes vidéos et tes projets restent sur ton PC, sans compte à créer. Avec une clé API, l'IA choisie reçoit tes demandes, le texte de ce qui est dit et les images à regarder, jamais la vidéo entière. Ta clé est chiffrée sur ton PC.
+
+## Un problème ?
+
+C'est une première version, il peut rester des bugs. Décris ce qui s'est passé dans l'onglet [Issues](https://github.com/nassim-just-grizzyRL/autocut-public/issues).
 
 Logiciels libres utilisés : voir [LICENCES.txt](LICENCES.txt).
