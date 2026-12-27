@@ -4,12 +4,14 @@
 
 ### [⬇ Télécharger Montiva pour Windows](https://github.com/nassim-just-grizzyRL/autocut-public/raw/main/Montiva-Installer.exe)
 
-Version 1.2 · Gratuit · Windows 64 bits · 52 Mo
+Version 1.3 · Gratuit · Windows 64 bits · 59 Mo
 
 ![Montiva avec une vidéo, des sous-titres et une animation](images/montage.png)
 
 ## Ce qu'il fait tout seul
 
+- **Shorts automatiques** : donne une longue vidéo, Montiva trouve les meilleurs moments et en fait des vidéos verticales avec sous-titres. Tu les regardes, tu corriges les titres, tu gardes celles que tu veux.
+- **Voix propre** : enlève le souffle et l'écho, garde ta voix au même volume et baisse la musique quand tu parles. Tu compares avant et après, et ton fichier d'origine n'est pas modifié.
 - **Couper les blancs** : enlève les silences, et les bruits parasites comme le clavier ou la toux. Tu règles la durée et la marge, et tu peux tout remettre.
 - **Enlever les répétitions** : trouve les phrases redites et les bégaiements, et garde la dernière prise. Tu vois ce qui sera coupé avant de valider.
 - **Sous-titres automatiques** : écrit ce que tu dis, mot par mot, avec 40 styles. Chaque phrase se corrige d'un clic.
@@ -42,7 +44,8 @@ Il peut aussi regarder les animations d'une vidéo et en créer du même genre, 
 - « zoom punch ici avec un whoosh »
 - « écris SALUT en jaune en haut pendant 2 secondes »
 - « coupe les blancs et mets des sous-titres »
-- « passe en format TikTok »
+- « fais des shorts avec cette vidéo »
+- « enlève le bruit de fond »
 
 Tu choisis ton IA à l'installation, et tu peux en changer quand tu veux :
 
