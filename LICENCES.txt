@@ -1,0 +1,22 @@
+LOGICIELS LIBRES UTILISÉS PAR AUTOCUT
+
+Fournis avec AutoCut
+  Python 3.12              licence PSF            https://www.python.org
+  NumPy                    BSD 3-Clause           https://numpy.org
+  FFmpeg, avec x264        GPL v3                 https://ffmpeg.org
+                           programme séparé, appelé par AutoCut ; copie : imageio-ffmpeg
+                           (BSD 2-Clause), sources : https://ffmpeg.org/download.html
+  sherpa-onnx              Apache 2.0             https://github.com/k2-fsa/sherpa-onnx
+  ONNX Runtime             MIT                    https://github.com/microsoft/onnxruntime
+  Silero VAD               MIT                    https://github.com/snakers4/silero-vad
+  Polices                  OFL et Apache 2.0      voir app\web\polices\LICENCES.txt
+
+Téléchargés seulement si tu t'en sers
+  llama.cpp                MIT                    https://github.com/ggml-org/llama.cpp
+  Qwen3 et Qwen3-VL        Apache 2.0             https://huggingface.co/Qwen
+  Parakeet TDT 0.6B v3     CC-BY-4.0, NVIDIA      https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3
+
+Le texte complet de la GPL v3 : https://www.gnu.org/licenses/gpl-3.0.html
+
+Les noms Claude, ChatGPT, Gemini, Mistral et OpenRouter appartiennent à leurs
+propriétaires. AutoCut n'est lié à aucun d'eux.
