@@ -1,10 +1,10 @@
-LOGICIELS LIBRES UTILISÉS PAR AUTOCUT 1.1
+LOGICIELS LIBRES UTILISÉS PAR MONTIVA 1.2
 
-Fournis avec AutoCut
+Fournis avec Montiva
   Python 3.12              licence PSF            https://www.python.org
   NumPy                    BSD 3-Clause           https://numpy.org
   FFmpeg, avec x264        GPL v3                 https://ffmpeg.org
-                           programme séparé, appelé par AutoCut ; copie : imageio-ffmpeg
+                           programme séparé, appelé par Montiva ; copie : imageio-ffmpeg
                            (BSD 2-Clause), sources : https://ffmpeg.org/download.html
   sherpa-onnx              Apache 2.0             https://github.com/k2-fsa/sherpa-onnx
   WebView2 Loader          BSD 3-Clause, Microsoft https://www.nuget.org/packages/Microsoft.Web.WebView2
@@ -16,13 +16,11 @@ Téléchargés seulement si tu t'en sers
   llama.cpp                MIT                    https://github.com/ggml-org/llama.cpp
   Qwen3 et Qwen3-VL        Apache 2.0             https://huggingface.co/Qwen
   Parakeet TDT 0.6B v3     CC-BY-4.0, NVIDIA      https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3
-  yt-dlp                   Unlicense              https://github.com/yt-dlp/yt-dlp
-  Deno                     MIT                    https://deno.com
 
 Le texte complet de la GPL v3 : https://www.gnu.org/licenses/gpl-3.0.html
 
 Les noms Claude, ChatGPT, Gemini, Mistral et OpenRouter appartiennent à leurs
-propriétaires. AutoCut n'est lié à aucun d'eux.
+propriétaires. Montiva n'est lié à aucun d'eux.
 
 
 WebView2 Loader

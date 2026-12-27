@@ -1,12 +1,12 @@
-# AutoCut
+# Montiva
 
-**Le montage vidéo simple, même si tu débutes.** AutoCut coupe les blancs, écrit les sous-titres et pose les animations. Tu gardes la main sur tout.
+**Le montage vidéo simple, même si tu débutes.** Montiva coupe les blancs, écrit les sous-titres et pose les animations. Tu gardes la main sur tout.
 
-### [⬇ Télécharger AutoCut pour Windows](https://github.com/nassim-just-grizzyRL/autocut-public/raw/main/AutoCut-Installer.exe)
+### [⬇ Télécharger Montiva pour Windows](https://github.com/nassim-just-grizzyRL/autocut-public/raw/main/Montiva-Installer.exe)
 
-Version 1.1 · Gratuit · Windows 64 bits · 52 Mo
+Version 1.2 · Gratuit · Windows 64 bits · 52 Mo
 
-![AutoCut avec une vidéo, des sous-titres et une animation](images/montage.png)
+![Montiva avec une vidéo, des sous-titres et une animation](images/montage.png)
 
 ## Ce qu'il fait tout seul
 
@@ -19,7 +19,7 @@ Version 1.1 · Gratuit · Windows 64 bits · 52 Mo
 
 ## Monter dans ton style
 
-Donne à AutoCut des vidéos montées comme tu aimes. Il retient le rythme, les zooms, les sous-titres, les couleurs et les types d'animations, jamais le sujet. Ensuite, onglet **Montage** : choisis le style, clique « Monter ma vidéo ».
+Donne à Montiva des vidéos montées comme tu aimes. Il retient le rythme, les zooms, les sous-titres, les couleurs et les types d'animations, jamais le sujet. Ensuite, onglet **Montage** : choisis le style, clique « Monter ma vidéo ».
 
 Il peut aussi regarder les animations d'une vidéo et en créer du même genre, que tu modifies ensuite.
 
@@ -31,7 +31,7 @@ Il peut aussi regarder les animations d'une vidéo et en créer du même genre, 
 - **Tes propres motion designs**, à partir d'une description ou d'une image
 - Points d'animation pour faire bouger la taille, la position, la rotation et l'opacité
 - Vitesse, arrêt sur image, couleurs, plusieurs pistes, annuler et rétablir
-- Un son seul suffit : AutoCut peut créer les images à partir de ta voix
+- Un son seul suffit : Montiva peut créer les images à partir de ta voix
 
 ![Les styles de texte](images/textes.png)
 
@@ -52,7 +52,7 @@ Tu choisis ton IA à l'installation, et tu peux en changer quand tu veux :
 | **Avec ta clé API** (Claude, ChatGPT, Gemini, Mistral, OpenRouter…) | Payé par ton compte API | Oui | Les petits PC, ou ceux qui ont déjà une clé |
 | **Sans IA** | Gratuit | Non | La coupe, les sous-titres et les animations marchent quand même |
 
-Pour l'IA sur ton PC, AutoCut regarde ta machine et te conseille un modèle :
+Pour l'IA sur ton PC, Montiva regarde ta machine et te conseille un modèle :
 
 | Modèle | Téléchargement | Conseillé pour |
 |---|---|---|
@@ -70,13 +70,13 @@ Pour l'IA sur ton PC, AutoCut regarde ta machine et te conseille un modèle :
 
 ## Installer
 
-1. [Télécharge l'installeur](https://github.com/nassim-just-grizzyRL/autocut-public/raw/main/AutoCut-Installer.exe) et ouvre-le.
+1. [Télécharge l'installeur](https://github.com/nassim-just-grizzyRL/autocut-public/raw/main/Montiva-Installer.exe) et ouvre-le.
 2. Windows peut afficher « Windows a protégé votre ordinateur », car l'installeur n'est pas signé. Clique « Informations complémentaires », puis « Exécuter quand même ».
 3. Choisis ton IA, et c'est prêt.
 
-**Il faut** Windows 10 ou 11 en 64 bits et environ 250 Mo libres. AutoCut s'ouvre dans sa propre fenêtre grâce à WebView2, déjà présent dans Windows 11 et presque tous les Windows 10. S'il manque, AutoCut s'ouvre dans une fenêtre de ton navigateur. Les sous-titres téléchargent 490 Mo la première fois, puis marchent sans internet. Une carte graphique n'est pas obligatoire, mais elle rend l'IA bien plus rapide.
+**Il faut** Windows 10 ou 11 en 64 bits et environ 250 Mo libres. Montiva s'ouvre dans sa propre fenêtre grâce à WebView2, déjà présent dans Windows 11 et presque tous les Windows 10. S'il manque, Montiva s'ouvre dans une fenêtre de ton navigateur. Les sous-titres téléchargent 490 Mo la première fois, puis marchent sans internet. Une carte graphique n'est pas obligatoire, mais elle rend l'IA bien plus rapide.
 
-**Pour mettre à jour**, réinstalle par-dessus : tes projets sont gardés. **Pour désinstaller**, passe par les paramètres de Windows.
+**Pour mettre à jour**, réinstalle par-dessus : tes projets sont gardés. Si tu avais AutoCut (l'ancien nom), Montiva le remplace et reprend tes projets. **Pour désinstaller**, passe par les paramètres de Windows.
 
 ## Vie privée
 
