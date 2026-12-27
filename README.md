@@ -4,7 +4,7 @@
 
 ### [⬇ Télécharger AutoCut pour Windows](https://github.com/nassim-just-grizzyRL/autocut-public/raw/main/AutoCut-Installer.exe)
 
-Version 1.0 · Gratuit · Windows 64 bits · 52 Mo
+Version 1.1 · Gratuit · Windows 64 bits · 52 Mo
 
 ![AutoCut avec une vidéo, des sous-titres et une animation](images/montage.png)
 
@@ -74,7 +74,7 @@ Pour l'IA sur ton PC, AutoCut regarde ta machine et te conseille un modèle :
 2. Windows peut afficher « Windows a protégé votre ordinateur », car l'installeur n'est pas signé. Clique « Informations complémentaires », puis « Exécuter quand même ».
 3. Choisis ton IA, et c'est prêt.
 
-**Il faut** Windows 10 ou 11 en 64 bits et environ 250 Mo libres. Les sous-titres téléchargent 490 Mo la première fois, puis marchent sans internet. Une carte graphique n'est pas obligatoire, mais elle rend l'IA bien plus rapide.
+**Il faut** Windows 10 ou 11 en 64 bits et environ 250 Mo libres. AutoCut s'ouvre dans sa propre fenêtre grâce à WebView2, déjà présent dans Windows 11 et presque tous les Windows 10. S'il manque, AutoCut s'ouvre dans une fenêtre de ton navigateur. Les sous-titres téléchargent 490 Mo la première fois, puis marchent sans internet. Une carte graphique n'est pas obligatoire, mais elle rend l'IA bien plus rapide.
 
 **Pour mettre à jour**, réinstalle par-dessus : tes projets sont gardés. **Pour désinstaller**, passe par les paramètres de Windows.
 
@@ -84,6 +84,6 @@ Tes vidéos et tes projets restent sur ton PC, sans compte à créer. Avec une c
 
 ## Un problème ?
 
-C'est une première version, il peut rester des bugs. Décris ce qui s'est passé dans l'onglet [Issues](https://github.com/nassim-just-grizzyRL/autocut-public/issues).
+Il peut rester des bugs. Décris ce qui s'est passé dans l'onglet [Issues](https://github.com/nassim-just-grizzyRL/autocut-public/issues).
 
 Logiciels libres utilisés : voir [LICENCES.txt](LICENCES.txt).
