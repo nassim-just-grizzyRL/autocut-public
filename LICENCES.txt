@@ -1,4 +1,4 @@
-LOGICIELS LIBRES UTILISÉS PAR MONTIVA 1.3
+LOGICIELS LIBRES UTILISÉS PAR MONTIVA
 
 Fournis avec Montiva
   Python 3.12              licence PSF            https://www.python.org
@@ -10,12 +10,11 @@ Fournis avec Montiva
   WebView2 Loader          BSD 3-Clause, Microsoft https://www.nuget.org/packages/Microsoft.Web.WebView2
   ONNX Runtime             MIT                    https://github.com/microsoft/onnxruntime
   Silero VAD               MIT                    https://github.com/snakers4/silero-vad
-  DPDFNet                  Apache 2.0, Ceva       https://github.com/ceva-ip/DPDFNet
-  Polices                  OFL et Apache 2.0      voir app\web\polices\LICENCES.txt
+  Polices                  OFL                    voir app\web\polices\LICENCES.txt
 
 Téléchargés seulement si tu t'en sers
   llama.cpp                MIT                    https://github.com/ggml-org/llama.cpp
-  Qwen3 et Qwen3-VL        Apache 2.0             https://huggingface.co/Qwen
+  Qwen3                    Apache 2.0             https://huggingface.co/Qwen
   Parakeet TDT 0.6B v3     CC-BY-4.0, NVIDIA      https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3
 
 Le texte complet de la GPL v3 : https://www.gnu.org/licenses/gpl-3.0.html

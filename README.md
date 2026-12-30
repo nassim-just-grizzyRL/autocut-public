@@ -1,75 +1,49 @@
 # Montiva
 
-**Le montage vidéo simple, même si tu débutes.** Montiva coupe les blancs, écrit les sous-titres et pose les animations. Tu gardes la main sur tout.
+**Donne ta vidéo, elle ressort coupée.** Montiva enlève les blancs et les répétitions, puis exporte. C'est tout ce qu'il fait.
 
 ### [⬇ Télécharger Montiva pour Windows](https://github.com/nassim-just-grizzyRL/autocut-public/raw/main/Montiva-Installer.exe)
 
-Version 1.3 · Gratuit · Windows 64 bits · 59 Mo
+Version 2.0 · Gratuit · Windows 64 bits
 
-![Montiva avec une vidéo, des sous-titres et une animation](images/montage.png)
+![Le cut montage : le texte barré est coupé](images/cut-montage.png)
 
-## Ce qu'il fait tout seul
+## Deux façons de couper
 
-- **Shorts automatiques** : donne une longue vidéo, Montiva trouve les meilleurs moments et en fait des vidéos verticales avec sous-titres. Tu les regardes, tu corriges les titres, tu gardes celles que tu veux.
-- **Voix propre** : enlève le souffle et l'écho, garde ta voix au même volume et baisse la musique quand tu parles. Tu compares avant et après, et ton fichier d'origine n'est pas modifié.
-- **Couper les blancs** : enlève les silences, et les bruits parasites comme le clavier ou la toux. Tu règles la durée et la marge, et tu peux tout remettre.
-- **Enlever les répétitions** : trouve les phrases redites et les bégaiements, et garde la dernière prise. Tu vois ce qui sera coupé avant de valider.
-- **Sous-titres automatiques** : écrit ce que tu dis, mot par mot, avec 40 styles. Chaque phrase se corrige d'un clic.
-- **Motion design automatique** : pose des animations sur les moments importants. Tu peux décrire ce que tu veux : « des chiffres façon néon, rien de trop chargé ».
-- **Zooms automatiques** : resserre un plan sur deux pour donner du rythme.
-- **Photo de profil animée** : ta photo apparaît en petit et bouge avec ta voix.
+**Cut classique** enlève les blancs, et si tu veux les bruits de clavier, les chocs et la toux. C'est prêt en quelques secondes. Tu règles la durée des blancs, la marge autour de la voix et le volume.
 
-## Monter dans ton style
+**Cut montage** : une IA lit tout ce que tu dis et coupe comme un monteur :
 
-Donne à Montiva des vidéos montées comme tu aimes. Il retient le rythme, les zooms, les sous-titres, les couleurs et les types d'animations, jamais le sujet. Ensuite, onglet **Montage** : choisis le style, clique « Monter ma vidéo ».
+- les blancs, avec une pause plus courte au milieu d'une phrase qu'à la fin
+- les « euh » et les bégaiements
+- les phrases ratées que tu recommences
+- les « attends, je la refais »
+- les idées que tu répètes **avec d'autres mots** : « la chaîne est complètement rouillée », puis « il y a de la rouille partout »
 
-Il peut aussi regarder les animations d'une vidéo et en créer du même genre, que tu modifies ensuite.
+Quand l'IA n'est pas sûre, elle ne coupe pas : elle te montre le passage, à toi de décider.
 
-## Monter à la main
+## Tu gardes la main
 
-- Près de **700 animations** rangées par catégories : gaming, histoire, humour, chiffres, schémas, réseaux…
-- **123 styles de texte**, des effets, des looks, des transitions et des bruitages
-- **Tes propres bruitages**, gardés pour toutes tes vidéos
-- **Tes propres motion designs**, à partir d'une description ou d'une image
-- Points d'animation pour faire bouger la taille, la position, la rotation et l'opacité
-- Vitesse, arrêt sur image, couleurs, plusieurs pistes, annuler et rétablir
-- Un son seul suffit : Montiva peut créer les images à partir de ta voix
+- Le texte barré est coupé. Un clic dessus, et il revient.
+- Sélectionne des mots pour les couper toi-même.
+- Clique une zone rouge sur la ligne de temps pour la garder.
+- Ta vidéo d'origine n'est jamais modifiée.
 
-![Les styles de texte](images/textes.png)
+![Le cut classique](images/cut-classique.png)
 
-## Demander à l'IA
+## Choisir ton IA
 
-Écris ta demande sous la vidéo, par exemple :
-
-- « zoom punch ici avec un whoosh »
-- « écris SALUT en jaune en haut pendant 2 secondes »
-- « coupe les blancs et mets des sous-titres »
-- « fais des shorts avec cette vidéo »
-- « enlève le bruit de fond »
-
-Tu choisis ton IA à l'installation, et tu peux en changer quand tu veux :
+Elle ne sert qu'au cut montage. Tu la choisis à l'installation et tu peux en changer quand tu veux.
 
 | | Prix | Internet | Pour qui |
 |---|---|---|---|
 | **Sur ton PC** | Gratuit | Seulement pour la télécharger | Ceux qui veulent tout garder chez eux |
 | **Avec ta clé API** (Claude, ChatGPT, Gemini, Mistral, OpenRouter…) | Payé par ton compte API | Oui | Les petits PC, ou ceux qui ont déjà une clé |
-| **Sans IA** | Gratuit | Non | La coupe, les sous-titres et les animations marchent quand même |
+| **Sans IA** | Gratuit | Non | Le cut montage trouve alors seulement les répétitions mot pour mot |
 
-Pour l'IA sur ton PC, Montiva regarde ta machine et te conseille un modèle :
+Pour l'IA sur ton PC, Montiva regarde ta machine et te conseille un modèle, de 1,8 à 9 Go. Sans carte graphique, elle est plus lente : compte plusieurs minutes pour une longue vidéo.
 
-| Modèle | Téléchargement | Conseillé pour |
-|---|---|---|
-| Léger | 1,8 Go | Petit PC |
-| Équilibré | 2,5 Go | La plupart des PC (8 Go de mémoire) |
-| Fort | 5 Go | Carte graphique de 8 Go |
-| Très fort | 9 Go | Carte graphique de 12 Go ou plus |
-
-![Le choix de l'IA](images/mon-ia.png)
-
-## Exporter
-
-- Vidéo **MP4** jusqu'en 4K, ou le son seul
-- Formats 16:9 (YouTube), 9:16 (TikTok, Reels, Shorts), 1:1, 4:5 et 21:9
+L'IA lit ce qui est dit, elle ne regarde pas les images. Elle peut se tromper : vérifie avant d'exporter.
 
 ## Installer
 
@@ -77,16 +51,16 @@ Pour l'IA sur ton PC, Montiva regarde ta machine et te conseille un modèle :
 2. Windows peut afficher « Windows a protégé votre ordinateur », car l'installeur n'est pas signé. Clique « Informations complémentaires », puis « Exécuter quand même ».
 3. Choisis ton IA, et c'est prêt.
 
-**Il faut** Windows 10 ou 11 en 64 bits et environ 250 Mo libres. Montiva s'ouvre dans sa propre fenêtre grâce à WebView2, déjà présent dans Windows 11 et presque tous les Windows 10. S'il manque, Montiva s'ouvre dans une fenêtre de ton navigateur. Les sous-titres téléchargent 490 Mo la première fois, puis marchent sans internet. Une carte graphique n'est pas obligatoire, mais elle rend l'IA bien plus rapide.
+**Il faut** Windows 10 ou 11 en 64 bits et environ 250 Mo libres, plus la place de tes vidéos. Le premier cut montage télécharge 490 Mo pour reconnaître la voix, puis marche sans internet. L'export utilise ta carte graphique NVIDIA si tu en as une.
 
-**Pour mettre à jour**, réinstalle par-dessus : tes projets sont gardés. Si tu avais AutoCut (l'ancien nom), Montiva le remplace et reprend tes projets. **Pour désinstaller**, passe par les paramètres de Windows.
+**Tu avais une version d'avant ?** Celle-ci la remplace et ne fait plus que couper : les anciens projets de montage ne s'ouvrent plus. Ils restent sur ton PC tant que tu ne cliques pas « Les effacer ».
 
 ## Vie privée
 
-Tes vidéos et tes projets restent sur ton PC, sans compte à créer. Avec une clé API, l'IA choisie reçoit tes demandes, le texte de ce qui est dit et les images à regarder, jamais la vidéo entière. Ta clé est chiffrée sur ton PC.
+Tes vidéos restent sur ton PC, sans compte à créer. Avec une clé API, l'IA choisie reçoit seulement le texte de ce qui est dit. Ta clé est chiffrée sur ton PC.
 
 ## Un problème ?
 
-Il peut rester des bugs. Décris ce qui s'est passé dans l'onglet [Issues](https://github.com/nassim-just-grizzyRL/autocut-public/issues).
+Décris ce qui s'est passé dans l'onglet [Issues](https://github.com/nassim-just-grizzyRL/autocut-public/issues).
 
 Logiciels libres utilisés : voir [LICENCES.txt](LICENCES.txt).
